@@ -1,6 +1,6 @@
 {
-  "version": "2.0.13",
-  "url": "https://github.com/ChristianUlloa/updatemundocelular/releases/download/2.0.13/Sistema.exe",
-  "mensaje": "Actualizacion Visual, correccion combobox"
+  "version": "2.0.14",
+  "url": "https://github.com/ChristianUlloa/updatemundocelular/releases/download/2.0.14/Sistema.exe",
+  "mensaje": "Correcion edicion de inventario, copia saldo pendiente desde cuentas por cobrar"
 }
 
